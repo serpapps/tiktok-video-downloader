@@ -1,4 +1,4 @@
-# TikTok Video Downloader (Browser Extension)
+# TikTok Video Video Downloader (Browser Extension)
 
 > Download supported TikTok videos as MP4 files, including workflows that avoid the default watermark save path.
 
@@ -12,7 +12,7 @@ TikTok Video Downloader is a browser extension built for users who want a cleane
 
 ## Links
 
-- :rocket: Get it here: [TikTok Video Downloader](https://serp.ly/tiktok-video-downloader)
+- :rocket: Get it here: [TikTok Video Downloader](https://serp.ly/tiktok-video-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/tiktok-video-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/tiktok-video-downloader/issues)
@@ -130,7 +130,7 @@ Check whether your internet connection dropped during the export. TikTok CDNs re
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/tiktok-video-downloader](https://serp.ly/tiktok-video-downloader)
+Start here: [https://serp.ly/tiktok-video-downloader?via=github](https://serp.ly/tiktok-video-downloader?via=github)
 
 ## Installation Instructions
 
