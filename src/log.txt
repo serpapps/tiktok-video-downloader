@@ -1,0 +1,153 @@
+logger.js:109 2025-11-06T09:44:38.330Z [TIKTOK]: 🚀 [TikTok] Background script starting...
+logger.js:109 2025-11-06T09:44:38.332Z [TIKTOK]: ✅ Background script loaded successfully
+logger.js:109 2025-11-06T09:44:40.483Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:40.483Z [TIKTOK]: [TTD MIRROR] Object Video found using universal_data: https://v16-webapp-prime.tiktok.com/video/tos/maliva/tos-maliva-ve-0068c799-us/ooAIY4pXRgsIIirufgkAtF8IQlGrAffe0OoxiZ/?a=1988&bti=ODszNWYuMDE6&ch=0&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C&cv=1&br=5142&bt=2571&cs=0&ds=3&ft=-Csk_m.sPD12NbpCHd-UxxJFGY6e3wv25WcAp&mime_type=video_mp4&qs=0&rc=OmQ2Zjs0PDY3Njc5aWUzZkBpanVreXA5cjRkNzMzZzczNEBeNi0zLy5iX2AxNTViLWMvYSNrY3BnMmRjbDFhLS1kMS9zcw%3D%3D&btag=e00090000&expire=1762595159&l=2025110617444029466B7E4FAD6C6E7557&ply_type=2&policy=2&signature=52c48643816675e18eb6298f43b07479&tk=tt_chain_token
+logger.js:109 2025-11-06T09:44:41.891Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:41.891Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/tiktok/ppf/api/eligibility/v2
+logger.js:109 2025-11-06T09:44:42.149Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:42.149Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/story/user_list/
+logger.js:109 2025-11-06T09:44:42.388Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:42.388Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/inbox/notice_count/
+logger.js:109 2025-11-06T09:44:42.610Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:42.610Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/inbox/notice_list/
+logger.js:109 2025-11-06T09:44:42.828Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:42.828Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/feedback/v1/newest_reply/
+logger.js:109 2025-11-06T09:44:43.077Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:43.077Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/ba/business/suite/permission/list/
+logger.js:109 2025-11-06T09:44:43.284Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:43.284Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/ba/business/suite/permission/list/
+logger.js:109 2025-11-06T09:44:43.488Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:43.488Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/ba/business/suite/permission/list/
+logger.js:109 2025-11-06T09:44:43.738Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:43.738Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/user/list/
+logger.js:109 2025-11-06T09:44:44.107Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:44.107Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/compliance/settings/
+logger.js:109 2025-11-06T09:44:44.410Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:44.410Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/user/collection_list/
+logger.js:109 2025-11-06T09:44:44.614Z [TIKTOK]: 🔔 Background received message: Object
+logger.js:109 2025-11-06T09:44:44.614Z [TIKTOK]: [TTD MIRROR] Object 🧪 Response.json parsed for feed URL https://www.tiktok.com/api/share/settings/
+logger.js:109 2025-11-06T09:45:01.956Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:01.957Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:01.957Z'} 🚀 Click session start {requestedId: '7568490460948237070', info: {…}, t0: 22086}
+logger.js:109 2025-11-06T09:45:01.968Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:01.968Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:01.968Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:01.968Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:01.968Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:01.968Z'} 🧰 Attempting direct download first {url: 'https://v16-webapp-prime.tiktok.com/video/tos/mali…2c48643816675e18eb6298f43b07479&tk=tt_chain_token', filename: 'The master cat swordsman, Episode4 #aicatstory #catsoftiktok #ai_7568490460948237070.mp4'}
+logger.js:109 2025-11-06T09:45:08.153Z [TIKTOK]: 📥 Download completed: 6365
+logger.js:109 2025-11-06T09:45:11.514Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:11.514Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:11.514Z'} 🚀 Click session start {requestedId: '6964680600741513985', info: {…}, t0: 31644}
+logger.js:109 2025-11-06T09:45:11.514Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:11.515Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:11.515Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:11.515Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:11.515Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:11.515Z'} 🧰 Attempting direct download first {url: 'https://v16-webapp-prime.tiktok.com/video/tos/alis…a876eeb32d14ee1960d9e3beeb15f91&tk=tt_chain_token', filename: 'Ida ma kan slow dance 😂_6964680600741513985.mp4'}
+logger.js:109 2025-11-06T09:45:13.755Z [TIKTOK]: 📥 Download completed: 6366
+logger.js:109 2025-11-06T09:45:22.219Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:22.220Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:22.220Z'} 🚀 Click session start {requestedId: '7339063634233936682', info: {…}, t0: 42350}
+logger.js:109 2025-11-06T09:45:22.220Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:22.220Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:22.220Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:22.220Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:22.220Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:22.220Z'} 🧰 Attempting direct download first {url: 'https://v16-webapp-prime.tiktok.com/video/tos/mali…9adf3d589686c9ddaceed80c4ba912d&tk=tt_chain_token', filename: 'Part 2 is here—the more exciting story starts now! #ai #fyp #fun_7339063634233936682.mp4'}
+logger.js:109 2025-11-06T09:45:26.699Z [TIKTOK]: 📥 Download completed: 6367
+logger.js:109 2025-11-06T09:45:31.601Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:31.601Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:31.601Z'} 🚀 Click session start {requestedId: '7569523138261568263', info: {…}, t0: 51731}
+logger.js:109 2025-11-06T09:45:31.602Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:31.602Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:31.602Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:31.602Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:31.602Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:31.602Z'} triggerPlaybackAndWaitForUrl: container found {numericVideoId: '7569523138261568263', timeoutMs: 5000, probePlay: true}
+logger.js:109 2025-11-06T09:45:31.605Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:31.605Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:31.605Z'} triggerPlaybackAndWaitForUrl: probe play invoked
+logger.js:109 2025-11-06T09:45:31.605Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:31.605Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:31.605Z'} triggerPlaybackAndWaitForUrl: waiting for fresh url {t0: 51731, timeoutMs: 5000}
+logger.js:109 2025-11-06T09:45:36.631Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:36.631Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:36.631Z'} triggerPlaybackAndWaitForUrl: timeout without url
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:36.631Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:36.631Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:36.631Z'} ⏳ No direct URL captured within timeout
+logger.js:109 2025-11-06T09:45:36.632Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:36.632Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:36.632Z'} 🧰 Attempting page blob download {blobUrl: 'blob:https://www.tiktok.com/a3322a82-23c3-4c55-bd7e-a378c319195c', filename: 'loloheamanu_7569523138261568263.mp4', maxRecordMs: 180000}
+logger.js:109 2025-11-06T09:45:36.633Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:36.633Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:36.633Z'} Could not resolve video from feed card; suggest opening single-video page {id: '7569523138261568263'}
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:40.110Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:40.111Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:40.110Z'} 🚀 Click session start {requestedId: '7502288799859313409', info: {…}, t0: 60240}
+logger.js:109 2025-11-06T09:45:40.111Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:40.111Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:40.111Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:40.111Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:40.111Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:40.111Z'} triggerPlaybackAndWaitForUrl: container found {numericVideoId: '7502288799859313409', timeoutMs: 5000, probePlay: true}
+logger.js:109 2025-11-06T09:45:40.122Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:40.122Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:40.122Z'} triggerPlaybackAndWaitForUrl: probe play invoked
+logger.js:109 2025-11-06T09:45:40.122Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:40.122Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:40.122Z'} triggerPlaybackAndWaitForUrl: waiting for fresh url {t0: 60240, timeoutMs: 5000}
+logger.js:109 2025-11-06T09:45:45.152Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:45.152Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:45.152Z'} triggerPlaybackAndWaitForUrl: timeout without url
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:45.152Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:45.152Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:45.152Z'} ⏳ No direct URL captured within timeout
+logger.js:109 2025-11-06T09:45:45.152Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:45.152Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:45.152Z'} 🧰 Attempting page blob download {blobUrl: 'blob:https://www.tiktok.com/5396f58a-4bca-46b1-8a43-b174d49d306a', filename: 'Vibes for the day#fijitiktok🇫🇯_7502288799859313409.mp4', maxRecordMs: 16000}
+logger.js:109 2025-11-06T09:45:45.154Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:45.154Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:45.154Z'} Could not resolve video from feed card; suggest opening single-video page {id: '7502288799859313409'}
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:48.969Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:48.969Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:48.969Z'} 🚀 Click session start {requestedId: '7542176906548972302', info: {…}, t0: 69099}
+logger.js:109 2025-11-06T09:45:48.970Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:48.970Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:48.970Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:48.970Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:48.970Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:48.970Z'} triggerPlaybackAndWaitForUrl: container found {numericVideoId: '7542176906548972302', timeoutMs: 5000, probePlay: true}
+logger.js:109 2025-11-06T09:45:48.972Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:48.972Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:48.972Z'} triggerPlaybackAndWaitForUrl: probe play invoked
+logger.js:109 2025-11-06T09:45:48.972Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:48.972Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:48.972Z'} triggerPlaybackAndWaitForUrl: waiting for fresh url {t0: 69099, timeoutMs: 5000}
+logger.js:109 2025-11-06T09:45:53.998Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:53.998Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:53.998Z'} triggerPlaybackAndWaitForUrl: timeout without url
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:53.999Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:53.999Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:53.999Z'} ⏳ No direct URL captured within timeout
+logger.js:109 2025-11-06T09:45:53.999Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:53.999Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:53.999Z'} 🧰 Attempting page blob download {blobUrl: 'blob:https://www.tiktok.com/09e55056-d9b1-4a4c-b098-99efe559be8b', filename: '#amen #jesus #jesuslovesyou #jesuslovesyou #alleluia_7542176906548972302.mp4', maxRecordMs: 15000}
+logger.js:109 2025-11-06T09:45:54.000Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:45:54.000Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:54.000Z'} Could not resolve video from feed card; suggest opening single-video page {id: '7542176906548972302'}
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:45:57.023Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:45:57.024Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:57.023Z'} 🚀 Click session start {requestedId: '7516009100702960401', info: {…}, t0: 77135}
+logger.js:109 2025-11-06T09:45:57.024Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:57.024Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:57.024Z'} Scrolled container into view for probing
+logger.js:109 2025-11-06T09:45:57.024Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:57.025Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:57.025Z'} triggerPlaybackAndWaitForUrl: container found {numericVideoId: '7516009100702960401', timeoutMs: 5000, probePlay: true}
+logger.js:109 2025-11-06T09:45:57.026Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:57.026Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:57.026Z'} triggerPlaybackAndWaitForUrl: probe play invoked
+logger.js:109 2025-11-06T09:45:57.026Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'debug', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:108 2025-11-06T09:45:57.026Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:45:57.026Z'} triggerPlaybackAndWaitForUrl: waiting for fresh url {t0: 77135, timeoutMs: 5000}
+logger.js:109 2025-11-06T09:46:02.040Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:46:02.041Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:46:02.040Z'} triggerPlaybackAndWaitForUrl: timeout without url
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
+logger.js:109 2025-11-06T09:46:02.041Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(1), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:46:02.041Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:46:02.041Z'} ⏳ No direct URL captured within timeout
+logger.js:109 2025-11-06T09:46:02.041Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'info', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:109 2025-11-06T09:46:02.041Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:46:02.041Z'} 🧰 Attempting page blob download {blobUrl: 'blob:https://www.tiktok.com/0fb26355-4b0b-4fb4-8cff-ecac3b346a2b', filename: 'One w my girl while waiting for lunch 🤍#fyppppppppppppppppppppp_7516009100702960401.mp4', maxRecordMs: 16000}
+logger.js:109 2025-11-06T09:46:02.043Z [TIKTOK]: 🔔 Background received message: {action: 'ttd_log', level: 'warn', args: Array(2), url: 'https://www.tiktok.com/'}
+logger.js:110 2025-11-06T09:46:02.043Z [TIKTOK]: [TTD MIRROR] {from: 'content', tabId: 1310507589, url: 'https://www.tiktok.com/', page: 'https://www.tiktok.com/', time: '2025-11-06T09:46:02.043Z'} Could not resolve video from feed card; suggest opening single-video page {id: '7516009100702960401'}
+warn @ logger.js:110
+tiktokLogger_warn @ logger.js:118
+handleRequest @ background-enhanced.js:1016
+(anonymous) @ background-enhanced.js:995
