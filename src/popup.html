@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Downloader for TikTok</title>
+    <style id="serp-auth-boot-css">#activationSection{display:none !important;} #activationSection[data-serp-auth-ui="1"]{display:block !important;}</style>
+    <script src="site-config.js"></script>
+    <script src="logger.js"></script>
+    <link rel="stylesheet" href="styles/styles.css" />
+      <link rel="stylesheet" href="./styles/popup-enhanced.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Help text display area at the very top -->
+      <div id="helpTextDisplay" class="help-text-display hidden">
+        <div class="help-text-content">
+          <strong>How to Use:</strong> Navigate to a TikTok video page, and the
+          extension will automatically detect and extract video information. The
+          video will be ready for download once detected.
+        </div>
+      </div>
+
+      <div class="header">
+        <h2>Video Downloader for TikTok</h2>
+        <div class="header-right">
+          <button id="helpBtn" class="help-btn" title="Help">&#x2753;</button>
+        </div>
+      </div>
+
+      <!-- Shown while we determine activation state (prevents blank UI/flicker) -->
+      <div id="bootSplash" class="status loading">Loading...</div>
+      <div id="activationSection" class="activation-section hidden"></div>
+
+      <div id="mainContent" class="hidden" style="margin-top: 20px">
+        <div id="status" class="status">
+          Navigate to a TikTok video page to begin.
+        </div>
+
+        <div class="overlay-settings">
+          <div class="setting-row">
+            <label for="overlayToggle">Show Download Overlays:</label>
+            <div class="toggle-container">
+              <input
+                type="checkbox"
+                id="overlayToggle"
+                class="toggle-checkbox"
+                checked
+              />
+              <label for="overlayToggle" class="toggle-label">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+          <div class="setting-description">
+            When enabled, download buttons will appear on TikTok videos when
+            browsing.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <!-- Settings button removed as requested -->
+      </div>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+    <script defer src="popup-enhanced.js"></script>
+    <script defer src="auth-ui.js"></script>
+    <script defer src="trial-banner.js"></script>
+    <script defer src="update-notifier.js"></script>
+</body>
+</html>
+
+
+
